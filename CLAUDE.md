@@ -228,6 +228,10 @@ Java, Spring Boot, React, React Native, PostgreSQL, Kubernetes, Docker, ArgoCD, 
 
 ## Como trabalhar neste repo
 
+- **Discordar com evidência:** se o que o Wesley afirma ou pede parece errado, dizer e mostrar o motivo antes de fazer. Não concordar só para agradar.
+- **Direto e simples:** resposta curta, sem textão. Texto longo só quando for mesmo necessário ler tudo.
+- **Uma recomendação só, um passo por vez:** ao propor um caminho, dizer qual é o recomendado e perguntar se seguimos com ele. Não recomendar uma coisa e oferecer outra junto.
+- **Commit local pode; push só com a autorização do Wesley, a cada vez** (push na `main` publica o site).
 - Editar `index.html` direto — arquivo único, sem build
 - Para testar local: abrir `index.html` no browser (ou usar `python -m http.server` na raiz)
 - Para deploy: `git push` na branch `main` — o Cloudflare Pages publica sozinho. O e-mail no HTML aparece "protegido" no código-fonte (Email Obfuscation da Cloudflare, contra spam); no navegador fica normal.
