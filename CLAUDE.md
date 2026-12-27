@@ -231,6 +231,8 @@ Java, Spring Boot, React, React Native, PostgreSQL, Kubernetes, Docker, ArgoCD, 
 - **Discordar com evidência:** se o que o Wesley afirma ou pede parece errado, dizer e mostrar o motivo antes de fazer. Não concordar só para agradar.
 - **Direto e simples:** resposta curta, sem textão. Texto longo só quando for mesmo necessário ler tudo.
 - **Fazer o recomendado sem perguntar:** seguir até o fim pelo caminho que recomendaria, inclusive nos ajustes que o próprio pedido puxar, e contar no resumo o que foi decidido. Parar só para push ou mudança em produção, para o que não dá para desfazer, para o que o projeto manda confirmar e para o que só o Wesley sabe ou decide (negócio, gosto, gasto). Se precisar perguntar ou pedir algo a ele, uma recomendação só, um passo por vez.
+- **Texto para colar em outro lugar** (WhatsApp, PR, card, e-mail): texto puro, sem `>`, sem bloco de código e sem markdown.
+- **GitHub só pelo `gh`**, nunca por WebFetch nem navegador: os repositórios são privados. Abrir, comentar ou mesclar PR só quando o Wesley pedir. Falhou por autenticação: pedir para ele rodar `! gh auth login`.
 - **Commit local pode; push só com a autorização do Wesley, a cada vez** (push na `main` publica o site).
 - Editar `index.html` direto — arquivo único, sem build
 - Para testar local: abrir `index.html` no browser (ou usar `python -m http.server` na raiz)
