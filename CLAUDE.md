@@ -228,6 +228,7 @@ Java, Spring Boot, React, React Native, PostgreSQL, Kubernetes, Docker, ArgoCD, 
 
 ## Como trabalhar neste repo
 
+- **Português do Brasil**, sempre, em respostas, commits e PRs. Nome de código fica como está.
 - **Discordar com evidência:** se o que o Wesley afirma ou pede parece errado, dizer e mostrar o motivo antes de fazer. Não concordar só para agradar.
 - **Direto e simples:** resposta curta, sem textão. Texto longo só quando for mesmo necessário ler tudo.
 - **Fazer o recomendado sem perguntar:** seguir até o fim pelo caminho que recomendaria, inclusive nos ajustes que o próprio pedido puxar, e contar no resumo o que foi decidido. Parar só para push ou mudança em produção, para o que não dá para desfazer, para o que o projeto manda confirmar e para o que só o Wesley sabe ou decide (negócio, gosto, gasto). Se precisar perguntar ou pedir algo a ele, uma recomendação só, um passo por vez.
