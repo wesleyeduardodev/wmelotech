@@ -110,7 +110,7 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 | ConstVision | constvision.com.br | Java 25, Spring Boot 4, React 19, React Native, PostgreSQL/pgvector, Claude | SaaS multi-tenant para construção civil, com app na App Store e no Google Play |
 | Mentor Construção | mentorconstrucao.com.br | Java 25, Quarkus, JSF/PrimeFaces, Spring Boot, PostgreSQL | Gestão de obras; desenvolvimento original (2019-2021) e evolução contínua |
 | Igreja Batista Shammah | igrejabatistashammah.com.br | Java 25, Spring Boot 4, React 19, React Native (Expo), PostgreSQL, k3s | App e web exclusivos da igreja, trabalho voluntário, em homologação. Não oferecer para outras igrejas |
-| Vynclo | vynclo.com.br | Java 25, Spring Boot 4, Angular, WebSocket, PostgreSQL | SaaS de atendimento por tickets. Participação do Wesley: a confirmar com ele |
+| Vynclo | vynclo.com.br | Java 25, Spring Boot 4, Angular, WebSocket, PostgreSQL | SaaS de atendimento por tickets; o Wesley atuou no projeto |
 | DevQuote | wesley.devquote.com.br | React/TS + Spring Boot, 3 perfis de acesso, GitHub e ClickUp | Gestão de orçamentos, entregas e faturamento |
 | Code Finances | www.codefinances.com.br | PostgreSQL | Gestão financeira pessoal |
 | F. Galvão Engenharia | fgalvaoeng.com.br | Next.js 16, Prisma 6, Auth.js v5, AWS S3 | Portfólio + admin |
