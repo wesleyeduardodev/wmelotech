@@ -27,17 +27,15 @@ Empresa de tecnologia que desenvolve **software sob medida** para empresas, com 
 
 ## Alguns projetos
 
-- **[Placar Eleição](https://placareleicao.com.br):** apuração do 2º turno de 2026 em tempo real, com cerca de 50 mil visitas na noite; hoje guarda o resultado.
+- **[ConstVision](https://www.constvision.com.br):** plataforma de custo, prazo e viabilidade de obras, com IA e aplicativo.
+- **[Mentor Construção](https://mentorconstrucao.com.br):** gestão de obras, com aplicativo que funciona sem internet.
+- **IA no WhatsApp:** atendimento que conversa, anota os dados e chama a equipe; em uso na Mentor e no ConstVision.
+- **[Placar Eleição](https://placareleicao.com.br):** apuração do 2º turno de 2026 em tempo real, com cerca de 50 mil visitas no dia; hoje guarda o resultado.
 - **[Mês em Ordem](https://www.mesemordem.com.br):** app para organizar o dinheiro do mês.
-- **[ConstVision](https://www.constvision.com.br):** plataforma de custo, prazo e viabilidade de obras, com IA e app nas lojas.
-- **[Mentor Construção](https://mentorconstrucao.com.br):** gestão de obras para construtoras.
-- **[Igreja Batista Shammah](https://igrejabatistashammah.com.br):** app e web da igreja, em homologação.
-- **[Vynclo](https://vynclo.com.br):** atendimento por tickets para empresas.
-- **[Code Finances](https://www.codefinances.com.br):** gestão financeira pessoal.
-- **[DevQuote](https://wesley.devquote.com.br):** gestão de tarefas e faturamento.
-- **[F. Galvão Engenharia](https://www.fgalvaoeng.com.br):** portfólio com painel de administração.
+- **[Igreja Batista Shammah](https://igrejabatistashammah.com.br):** app e web da igreja, em fase de testes.
+- **[Fernanda Galvão](https://www.fgalvaoeng.com.br):** site de arquitetura e engenharia com painel de administração.
 
-A lista completa está no [site](https://wmelotech.com.br/#projetos).
+Veja as telas no [site](https://wmelotech.com.br/#projetos).
 
 ## Quem está por trás
 

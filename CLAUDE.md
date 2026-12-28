@@ -77,20 +77,28 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 ## Seções do Site (estado atual)
 
 1. **Navegação** — logo SVG inline + links âncora + "Fale conosco"
-2. **Topo** — "Sistemas e aplicativos sob medida, do PIX à inteligência artificial", WhatsApp + Ver projetos, telas do Mês em Ordem e do app da igreja, e 3 números (15+ anos, 10+ projetos, ~50 mil visitas em uma noite)
-3. **Projetos** — 4 cases grandes com tela, problema e resultado (Mês em Ordem, ConstVision, Igreja Shammah, Placar Eleição) + lista "Outros projetos" com 6
-4. **Serviços** — integração com bancos e pagamentos em destaque + 6 serviços
+2. **Topo** — "Sistemas e aplicativos sob medida, do PIX à inteligência artificial", WhatsApp + Ver projetos, celular com a IA atendendo no WhatsApp na frente do painel do ConstVision, e 3 números (15+ anos, 24 horas de IA no WhatsApp, ~50 mil visitas em um dia no Placar Eleição)
+3. **Projetos** — 4 cases grandes, do mais forte para o menos: ConstVision, Mentor Construção, IA no WhatsApp, Placar Eleição + "Outros projetos" com 3
+4. **Serviços** — 2 destaques com botão próprio (PIX/bancos e IA no WhatsApp) + 6 serviços
 5. **Como trabalhamos** — 5 passos (Conversa, Proposta, Construção, Entrega, Suporte)
-6. **Sobre** — quem constrói + trajetória em 5 marcos + uma linha de tecnologias para quem é da área
-7. **Contato** e **rodapé** (CNPJ)
+6. **Sobre** — quem constrói + experiência do Wesley em 5 marcos (com o aviso de que CVC, Caixa e Neogrid não são clientes) + uma linha de tecnologias para quem é da área
+7. **Contato** — 4 opções ("Um sistema novo", "Um aplicativo"...), cada uma abre o WhatsApp com a mensagem pronta; telefone e e-mail clicáveis
+8. **Rodapé** (CNPJ) e **botão fixo do WhatsApp** no celular (até 900 px): some no topo e no contato, onde já há botão
+
+**O celular vem primeiro:** a maioria dos acessos é por ele. Conferir toda mudança em 320, 360, 390 e 412 px: sem rolagem
+lateral, área de toque de 44 px ou mais e texto das telas legível.
+
+**O que não pode aparecer:** CVC, Caixa e Neogrid como clientes; o nome da ferramenta usada na IA do WhatsApp; oferta do
+sistema da Shammah a outras igrejas; número, depoimento ou promessa (orçamento grátis, prazo de resposta) sem confirmação.
 
 **Textos:** escrever para o dono de empresa, não para programador. Dizer o benefício, sem jargão ("RAG", "deploy",
 "sprint") e sem frase defensiva ("não é hype"). Tecnologia só na linha "Para quem é da área". Ícones em SVG (`<symbol>`
 no início do `body`), nunca emoji. Texto com contraste mínimo de 4,5.
 
-**Telas dos projetos:** em `project-logos/telas/` (WebP, até ~100 KB), sempre com dados fictícios, nunca de cliente. As do
-Mês em Ordem e da igreja saíram de cópias locais com dados de teste; a do ConstVision é o painel "Exemplo ilustrativo" da
-página pública; a do Placar é o mapa, sem a coluna de parceiros.
+**Telas dos projetos:** as do topo, do ConstVision, da Mentor e da IA no WhatsApp são desenhadas em HTML/CSS dentro do
+`index.html` (nítidas e legíveis no celular), sempre com dados fictícios e o aviso de ilustrativa. Só o Placar usa imagem:
+`placar.webp` e, no celular, `placar-celular.webp` (mapa maior, legenda em HTML). Não usar as capturas da Mentor na Google
+Play: mostram dados de pessoas. As outras imagens de `project-logos/telas/` estão guardadas, fora da página.
 
 ---
 
@@ -122,16 +130,17 @@ página pública; a do Placar é o mapa, sem a coluna de parceiros.
 | F. Galvão Engenharia | fgalvaoeng.com.br | Next.js 16, Prisma 6, Auth.js v5, AWS S3 | Portfólio + admin |
 | Argonaut | argonaut-six.vercel.app | Next.js 16, Claude/OpenAI/Gemini API, ArgoCD, AES-256 | Chat IA + DevOps (fora do ar) |
 
-Cases grandes: Mês em Ordem, ConstVision, Igreja Shammah e Placar Eleição. Os demais ficam em "Outros projetos".
+Cases grandes: ConstVision e Mentor (os maiores), IA no WhatsApp (em uso nos dois) e Placar Eleição. Em "Outros projetos":
+Mês em Ordem, Igreja Shammah e Fernanda Galvão (F. Galvão).
 
-**Em manutenção:** o Argonaut está fora do ar e fica no fim da lista com `data-manutencao="Argonaut"`: o clique mostra o
-aviso "Argonaut está em manutenção" em vez de abrir a página de erro. Quando voltar, é só tirar o atributo.
+**Fora do site:** Argonaut (fora do ar), DevQuote e Code Finances (o link cai em uma tela de login que não ajuda a vender) e
+Vynclo (falta o Wesley confirmar o papel dele). Os logos continuam em `project-logos/`.
 
 **Imagem de compartilhamento:** `project-logos/og.png` (1200x630, fundo escuro), usada no Open Graph e no JSON-LD. Fica
 nessa pasta porque o build já a copia. Logo de projeto: SVG ou PNG de até 160 px, que o card mostra em 40 px.
 
-**Tamanho e espaços:** seções com 5,5rem em cima/embaixo (3,5rem no celular). O site tem ~11,5 telas de celular (390 px)
-e ~8,6 no computador (1366×768), e os projetos começam logo depois da primeira tela. Medir de novo ao acrescentar seção.
+**Tamanho e espaços:** seções com 5,5rem em cima/embaixo (3,5rem no celular). O site tem ~13 telas de celular (390 px)
+e ~9 no computador (1366×768). Medir de novo ao acrescentar seção.
 
 ---
 
@@ -198,11 +207,10 @@ Java, Spring Boot, React, React Native, PostgreSQL, Kubernetes, Docker, ArgoCD, 
 ## TODO / Roadmap
 
 ### Prioridade 1 — Posicionamento (próxima onda do site)
-- [ ] **Seção dedicada "IA & Automação"** — destacar Argonaut, ConstVision NLQ, publicação acadêmica, docência IFMA
-- [ ] **Promover Integrações Financeiras** como serviço-bandeira (reordenar)
-- [ ] **Seção "Por que WMelo Tech"** com 3-4 diferenciais (sistemas críticos, IA aplicada, integrações financeiras, sr engineering)
-- [ ] **Seção "Como Trabalhamos"** (processo: Descoberta → Spec → Sprint → Entrega → Suporte)
-- [ ] **Logos de empresas onde Wesley atuou** (CVC, Caixa via Globalweb, Neogrid, Mentor) como prova social honesta
+- [x] IA no WhatsApp como case e como serviço em destaque
+- [x] Integrações financeiras como serviço em destaque
+- [x] Seção "Como trabalhamos"
+- [ ] Depoimento de cliente e foto do Wesley (dependem dele)
 
 ### Prioridade 2 — SEO técnico
 - [x] `sitemap.xml` (atualizar o `lastmod` quando o site mudar)
