@@ -65,7 +65,7 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 - **Cor accent**: `#00d4aa` (verde-tech)
 - **Background**: `#0a0a0f` (quase preto com tom azulado)
 - **Responsivo**: Mobile-first com breakpoints em 900px e 600px
-- **Animações**: Scroll reveal (IntersectionObserver), typing effect no code block, orbs flutuantes, hover effects
+- **Animações**: Entrada suave ao rolar (IntersectionObserver) e hover; respeita "reduzir movimento" do aparelho
 - **Sem dependências externas** (exceto Google Fonts)
 - **Logo**: SVG inline (vector, sem fundo, escala perfeita) + `logo.png` na raiz (README); a imagem de compartilhamento é `project-logos/og.png`
 - **Deploy**: Cloudflare Pages, projeto `wmelotech` (push na `main` publica sozinho em ~1 min). O build copia **só** `index.html`, `logo.png`, `project-logos/`, `robots.txt` e `sitemap.xml` para `publico/` (o `CLAUDE.md`, o `README.md` e o `plans/` não vão para o ar). **Arquivo público novo na raiz? Incluir no build command** (painel → Workers & Pages → wmelotech → Settings → Build).
@@ -76,15 +76,21 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 
 ## Seções do Site (estado atual)
 
-1. **Navegação** — Logo SVG inline + links âncora + CTA "Fale Conosco" (fixo no topo, blur ao scroll)
-2. **Hero** — Badge "disponível para projetos", título com accent/outline, descrição, botões (WhatsApp + Serviços), stats (15+ anos desenvolvendo software, 10+ projetos, 4 passagens corporativas)
-3. **Sobre** — Code window animado com dados da empresa + texto descritivo + tags de tecnologias
-4. **Serviços** — 6 cards representando os CNAEs (Dev Sob Medida / Integrações Financeiras / Consultoria TI / Cloud & DevOps / IA / Treinamentos)
-5. **IA & Automação** — 4 serviços de IA com ícone + faixa de provas (Claude no ConstVision e no Mês em Ordem, artigo 2021, minicurso IFMA); sem cards de projeto, para não repetir a seção Projetos
-6. **Projetos** — Placar Eleição em destaque (largura toda, com os números da noite da apuração) + 9 cases em 3x3 (os mais fortes primeiro; Argonaut no fim). No celular (≤600 px) só os 4 primeiros aparecem, sem as etiquetas de tecnologia; o botão "Ver todos os projetos" abre o resto
-7. **Trajetória** — Timeline com 6 marcos de uma linha cada: CVC Corp → Globalweb (Caixa/FGTS) → Neogrid → Mentor Construção → IFMA (bacharel + pesquisa em IA) → Início autodidata (2011-2018)
-8. **Contato** — CTA box com WhatsApp, e-mail, telefone e localização
-9. **Footer** — Copyright + CNPJ + links âncora
+1. **Navegação** — logo SVG inline + links âncora + "Fale conosco"
+2. **Topo** — "Sistemas e aplicativos sob medida, do PIX à inteligência artificial", WhatsApp + Ver projetos, telas do Mês em Ordem e do app da igreja, e 3 números (15+ anos, 10+ projetos, ~50 mil visitas em uma noite)
+3. **Projetos** — 4 cases grandes com tela, problema e resultado (Mês em Ordem, ConstVision, Igreja Shammah, Placar Eleição) + lista "Outros projetos" com 6
+4. **Serviços** — integração com bancos e pagamentos em destaque + 6 serviços
+5. **Como trabalhamos** — 5 passos (Conversa, Proposta, Construção, Entrega, Suporte)
+6. **Sobre** — quem constrói + trajetória em 5 marcos + uma linha de tecnologias para quem é da área
+7. **Contato** e **rodapé** (CNPJ)
+
+**Textos:** escrever para o dono de empresa, não para programador. Dizer o benefício, sem jargão ("RAG", "deploy",
+"sprint") e sem frase defensiva ("não é hype"). Tecnologia só na linha "Para quem é da área". Ícones em SVG (`<symbol>`
+no início do `body`), nunca emoji. Texto com contraste mínimo de 4,5.
+
+**Telas dos projetos:** em `project-logos/telas/` (WebP, até ~100 KB), sempre com dados fictícios, nunca de cliente. As do
+Mês em Ordem e da igreja saíram de cópias locais com dados de teste; a do ConstVision é o painel "Exemplo ilustrativo" da
+página pública; a do Placar é o mapa, sem a coluna de parceiros.
 
 ---
 
@@ -105,7 +111,7 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 
 | Projeto | URL | Stack | Tipo |
 |---|---|---|---|
-| Placar Eleição | placareleicao.com.br | Cloudflare Workers + Durable Objects, R2 + CDN, React/TS, API do TSE | Apuração do 2º turno 2026 em tempo real (encerrada; hoje mostra o resultado e as gravações). Produto próprio, destaque em largura toda (`project-card--destaque`). Números do card: `placareleicao/docs/estado-atual.md` |
+| Placar Eleição | placareleicao.com.br | Cloudflare Workers + Durable Objects, R2 + CDN, React/TS, API do TSE | Apuração do 2º turno 2026 em tempo real (encerrada; hoje mostra o resultado e as gravações). Produto próprio, case grande. Números: `placareleicao/docs/estado-atual.md` |
 | Mês em Ordem | www.mesemordem.com.br | Java 25, Spring Boot 4, React 19, PostgreSQL, Spring AI, Open Finance (Pluggy) | Planejamento financeiro do mês. Open Finance e assistente de IA são liberados por pessoa |
 | ConstVision | constvision.com.br | Java 25, Spring Boot 4, React 19, React Native, PostgreSQL/pgvector, Claude | SaaS multi-tenant para construção civil, com app na App Store e no Google Play |
 | Mentor Construção | mentorconstrucao.com.br | Java 25, Quarkus, JSF/PrimeFaces, Spring Boot, PostgreSQL | Gestão de obras; desenvolvimento original (2019-2021) e evolução contínua |
@@ -116,17 +122,16 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 | F. Galvão Engenharia | fgalvaoeng.com.br | Next.js 16, Prisma 6, Auth.js v5, AWS S3 | Portfólio + admin |
 | Argonaut | argonaut-six.vercel.app | Next.js 16, Claude/OpenAI/Gemini API, ArgoCD, AES-256 | Chat IA + DevOps (fora do ar) |
 
-A ordem da tabela é a da página. A grade tem 9 cards (3x3): para entrar um, sai outro.
+Cases grandes: Mês em Ordem, ConstVision, Igreja Shammah e Placar Eleição. Os demais ficam em "Outros projetos".
 
-**Em manutenção:** o Argonaut está fora do ar e fica no fim da grade com `data-manutencao="Argonaut"`: o clique mostra o
+**Em manutenção:** o Argonaut está fora do ar e fica no fim da lista com `data-manutencao="Argonaut"`: o clique mostra o
 aviso "Argonaut está em manutenção" em vez de abrir a página de erro. Quando voltar, é só tirar o atributo.
 
 **Imagem de compartilhamento:** `project-logos/og.png` (1200x630, fundo escuro), usada no Open Graph e no JSON-LD. Fica
 nessa pasta porque o build já a copia. Logo de projeto: SVG ou PNG de até 160 px, que o card mostra em 40 px.
 
-**Tamanho e espaços:** seções com 4rem em cima/embaixo (3rem no celular); no celular o topo não ocupa a tela inteira.
-O site tem ~16 telas de celular (390 px) e ~11 no computador (1366×768); antes eram 24 e 12,7. Medir de novo ao
-acrescentar seção. A janela de código do "Sobre" reserva a altura do texto completo (não corta nem pula ao digitar).
+**Tamanho e espaços:** seções com 5,5rem em cima/embaixo (3,5rem no celular). O site tem ~11,5 telas de celular (390 px)
+e ~8,6 no computador (1366×768), e os projetos começam logo depois da primeira tela. Medir de novo ao acrescentar seção.
 
 ---
 
@@ -156,10 +161,10 @@ Java, Spring Boot, React, React Native, PostgreSQL, Kubernetes, Docker, ArgoCD, 
 --accent-glow: rgba(0, 212, 170, 0.15);
 --accent-dim: rgba(0, 212, 170, 0.6);
 --text-primary: #e8e8ef;
---text-secondary: #8888a0;
---text-muted: #55556a;
---border: rgba(255,255,255,0.06);
---border-accent: rgba(0, 212, 170, 0.2);
+--text-secondary: #a9a9bd;
+--text-muted: #8c8ca3;
+--border: rgba(255,255,255,0.08);
+--border-accent: rgba(0, 212, 170, 0.25);
 ```
 
 ---
