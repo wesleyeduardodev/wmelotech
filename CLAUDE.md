@@ -67,21 +67,21 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 - **Responsivo**: Mobile-first com breakpoints em 900px e 600px
 - **Animações**: Scroll reveal (IntersectionObserver), typing effect no code block, orbs flutuantes, hover effects
 - **Sem dependências externas** (exceto Google Fonts)
-- **Logo**: SVG inline (vector, sem fundo, escala perfeita) + `logo.png` na raiz para OG image / sharing
+- **Logo**: SVG inline (vector, sem fundo, escala perfeita) + `logo.png` na raiz (README); a imagem de compartilhamento é `project-logos/og.png`
 - **Deploy**: Cloudflare Pages, projeto `wmelotech` (push na `main` publica sozinho em ~1 min). O build copia **só** `index.html`, `logo.png`, `project-logos/`, `robots.txt` e `sitemap.xml` para `publico/` (o `CLAUDE.md`, o `README.md` e o `plans/` não vão para o ar). **Arquivo público novo na raiz? Incluir no build command** (painel → Workers & Pages → wmelotech → Settings → Build).
 - **DNS**: Cloudflare (nameservers `corey.ns.cloudflare.com` + `jade.ns.cloudflare.com`)
 - **E-mail**: Cloudflare Email Routing — `contato@wmelotech.com.br` → forward pro Gmail pessoal
 
 ---
 
-## Seções do Site (estado atual — 27/05/2026)
+## Seções do Site (estado atual)
 
 1. **Navegação** — Logo SVG inline + links âncora + CTA "Fale Conosco" (fixo no topo, blur ao scroll)
-2. **Hero** — Badge "disponível para projetos", título com accent/outline, descrição, botões (WhatsApp + Serviços), stats (15+ anos, 7 projetos, 4 passagens corporativas)
+2. **Hero** — Badge "disponível para projetos", título com accent/outline, descrição, botões (WhatsApp + Serviços), stats (15+ anos desenvolvendo software, 10+ projetos, 4 passagens corporativas)
 3. **Sobre** — Code window animado com dados da empresa + texto descritivo + tags de tecnologias
 4. **Serviços** — 6 cards representando os CNAEs (Dev Sob Medida / Integrações Financeiras / Consultoria TI / Cloud & DevOps / IA / Treinamentos)
-5. **IA & Automação** — 4 serviços de IA com ícone + faixa de provas (Claude no Mês em Ordem, artigo 2021, minicurso IFMA); sem cards de projeto, para não repetir a seção Projetos
-6. **Projetos** — Placar Eleição em destaque (largura toda, com números, selo que muda sozinho com a data da apuração) + 9 cases em 3x3 (os mais fortes primeiro; Argonaut e IA4Devs no fim). No celular (≤600 px) só os 4 primeiros aparecem, sem as etiquetas de tecnologia; o botão "Ver todos os projetos" abre o resto
+5. **IA & Automação** — 4 serviços de IA com ícone + faixa de provas (Claude no ConstVision e no Mês em Ordem, artigo 2021, minicurso IFMA); sem cards de projeto, para não repetir a seção Projetos
+6. **Projetos** — Placar Eleição em destaque (largura toda, com os números da noite da apuração) + 9 cases em 3x3 (os mais fortes primeiro; Argonaut no fim). No celular (≤600 px) só os 4 primeiros aparecem, sem as etiquetas de tecnologia; o botão "Ver todos os projetos" abre o resto
 7. **Trajetória** — Timeline com 6 marcos de uma linha cada: CVC Corp → Globalweb (Caixa/FGTS) → Neogrid → Mentor Construção → IFMA (bacharel + pesquisa em IA) → Início autodidata (2011-2018)
 8. **Contato** — CTA box com WhatsApp, e-mail, telefone e localização
 9. **Footer** — Copyright + CNPJ + links âncora
@@ -90,13 +90,13 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 
 ## Perfil Profissional do Wesley (para textos do site)
 
-- Senior Software Engineer com 15+ anos no mercado
+- Senior Software Engineer: programa desde 2011 (15+ anos) e trabalha na área desde 2019. No site, dizer "15+ anos desenvolvendo software", nunca "no mercado"
 - Especialista em **Java/Spring Boot**, microsserviços, PostgreSQL
 - Forte em **integrações bancárias**: Santander, Bradesco, PIX, BolePix, Paymee
 - Trabalha atualmente com sistemas financeiros na **CVC Corp** (maior grupo de viagens da AL) — desde fev/2024
 - **Experiência didática**: ministrou minicurso de IA no IFMA — Instituto Federal do Maranhão
 - Stack principal: Java, Spring Boot, React, React Native, PostgreSQL, Kubernetes, Docker, ArgoCD
-- **Publicação acadêmica em IA**: análise de sentimentos com SVM/Naive Bayes/redes neurais (Computer on The Beach 2021)
+- **Publicação acadêmica em IA**: classificação de tweets depressivos com SVM e Naive Bayes, 94% de acurácia (Computer on The Beach 2021)
 - Localizado em Santa Luzia, Maranhão
 
 ---
@@ -105,16 +105,24 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 
 | Projeto | URL | Stack | Tipo |
 |---|---|---|---|
-| ConstVision | constvision.com.br | Java 25, Spring Boot 4, React 19, PostgreSQL/pgvector | SaaS multi-tenant para construção civil |
+| Placar Eleição | placareleicao.com.br | Cloudflare Workers + Durable Objects, R2 + CDN, React/TS, API do TSE | Apuração do 2º turno 2026 em tempo real (encerrada; hoje mostra o resultado e as gravações). Produto próprio, destaque em largura toda (`project-card--destaque`). Números do card: `placareleicao/docs/estado-atual.md` |
+| Mês em Ordem | www.mesemordem.com.br | Java 25, Spring Boot 4, React 19, PostgreSQL, Spring AI, Open Finance (Pluggy) | Planejamento financeiro do mês. Open Finance e assistente de IA são liberados por pessoa |
+| ConstVision | constvision.com.br | Java 25, Spring Boot 4, React 19, React Native, PostgreSQL/pgvector, Claude | SaaS multi-tenant para construção civil, com app na App Store e no Google Play |
+| Mentor Construção | mentorconstrucao.com.br | Java 25, Quarkus, JSF/PrimeFaces, Spring Boot, PostgreSQL | Gestão de obras; desenvolvimento original (2019-2021) e evolução contínua |
+| Igreja Batista Shammah | igrejabatistashammah.com.br | Java 25, Spring Boot 4, React 19, React Native (Expo), PostgreSQL, k3s | App e web exclusivos da igreja, trabalho voluntário, em homologação. Não oferecer para outras igrejas |
+| Vynclo | vynclo.com.br | Java 25, Spring Boot 4, Angular, WebSocket, PostgreSQL | SaaS de atendimento por tickets. Participação do Wesley: a confirmar com ele |
+| DevQuote | wesley.devquote.com.br | React/TS + Spring Boot, 3 perfis de acesso, GitHub e ClickUp | Gestão de orçamentos, entregas e faturamento |
+| Code Finances | www.codefinances.com.br | PostgreSQL | Gestão financeira pessoal |
 | F. Galvão Engenharia | fgalvaoeng.com.br | Next.js 16, Prisma 6, Auth.js v5, AWS S3 | Portfólio + admin |
-| DevQuote | wesley.devquote.com.br | React/TS + Spring Boot, JWT, RBAC 4 níveis | Gestão de tarefas/faturamento |
-| Argonaut | argonaut-six.vercel.app | Next.js 16, Claude/OpenAI/Gemini API, ArgoCD, AES-256 | Chat IA + DevOps |
-| Mês em Ordem | www.mesemordem.com.br | Java 25, Spring Boot 4, React 19, PostgreSQL, Spring AI, Open Finance (Pluggy) | Planejamento financeiro do mês (substituiu o PlanFin em 14/10/2026) |
-| Achei Pedreiro | achei-pedreiro-site-production.up.railway.app | Spring Boot, PostgreSQL, mobile | Marketplace |
-| Placar Eleição | placareleicao.com.br | Cloudflare Workers + Durable Objects, R2 + CDN, React/TS, API do TSE | Apuração em tempo real do 2º turno 2026 (produto próprio; destaque em largura toda no topo dos Projetos, `project-card--destaque`) |
+| Argonaut | argonaut-six.vercel.app | Next.js 16, Claude/OpenAI/Gemini API, ArgoCD, AES-256 | Chat IA + DevOps (fora do ar) |
 
-**Em manutenção:** Argonaut e IA4Devs estão fora do ar e ficam no fim da grade de Projetos com `data-manutencao="Nome"`:
-o clique mostra o aviso "Nome está em manutenção" em vez de abrir a página de erro. Quando voltarem, é só tirar o atributo.
+A ordem da tabela é a da página. A grade tem 9 cards (3x3): para entrar um, sai outro.
+
+**Em manutenção:** o Argonaut está fora do ar e fica no fim da grade com `data-manutencao="Argonaut"`: o clique mostra o
+aviso "Argonaut está em manutenção" em vez de abrir a página de erro. Quando voltar, é só tirar o atributo.
+
+**Imagem de compartilhamento:** `project-logos/og.png` (1200x630, fundo escuro), usada no Open Graph e no JSON-LD. Fica
+nessa pasta porque o build já a copia. Logo de projeto: SVG ou PNG de até 160 px, que o card mostra em 40 px.
 
 **Tamanho e espaços:** seções com 4rem em cima/embaixo (3rem no celular); no celular o topo não ocupa a tela inteira.
 O site tem ~16 telas de celular (390 px) e ~11 no computador (1366×768); antes eram 24 e 12,7. Medir de novo ao
@@ -232,5 +240,5 @@ Java, Spring Boot, React, React Native, PostgreSQL, Kubernetes, Docker, ArgoCD, 
 - Editar `index.html` direto — arquivo único, sem build
 - Para testar local: abrir `index.html` no browser (ou usar `python -m http.server` na raiz)
 - Para deploy: `git push` na branch `main` — o Cloudflare Pages publica sozinho. O e-mail no HTML aparece "protegido" no código-fonte (Email Obfuscation da Cloudflare, contra spam); no navegador fica normal.
-- Logo em PNG (`logo.png`) é usada como OG image — manter na raiz, committed no git
+- `logo.png` na raiz é a original em alta, usada no README; a imagem de compartilhamento é gerada dela (`project-logos/og.png`)
 - Manter o tom do CSS: NUNCA introduzir frameworks ou bibliotecas — o diferencial é a leveza

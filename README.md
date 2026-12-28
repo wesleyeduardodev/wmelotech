@@ -27,10 +27,12 @@ Empresa de tecnologia que desenvolve **software sob medida** para empresas, com 
 
 ## Alguns projetos
 
-- **[Placar Eleição](https://placareleicao.com.br):** apuração da eleição para Presidente em tempo real, com mapa de todos os municípios.
-- **[Mês em Ordem](https://www.mesemordem.com.br):** app para organizar o dinheiro do mês, com bancos conectados e assistente de IA.
-- **[ConstVision](https://www.constvision.com.br):** plataforma para empresas da construção civil.
-- **[Mentor Construção](https://mentorconstrucao.com.br):** sistema para a área da construção.
+- **[Placar Eleição](https://placareleicao.com.br):** apuração do 2º turno de 2026 em tempo real, com cerca de 50 mil visitas na noite; hoje guarda o resultado.
+- **[Mês em Ordem](https://www.mesemordem.com.br):** app para organizar o dinheiro do mês.
+- **[ConstVision](https://www.constvision.com.br):** plataforma de custo, prazo e viabilidade de obras, com IA e app nas lojas.
+- **[Mentor Construção](https://mentorconstrucao.com.br):** gestão de obras para construtoras.
+- **[Igreja Batista Shammah](https://igrejabatistashammah.com.br):** app e web da igreja, em homologação.
+- **[Vynclo](https://vynclo.com.br):** atendimento por tickets para empresas.
 - **[Code Finances](https://www.codefinances.com.br):** gestão financeira pessoal.
 - **[DevQuote](https://wesley.devquote.com.br):** gestão de tarefas e faturamento.
 - **[F. Galvão Engenharia](https://www.fgalvaoeng.com.br):** portfólio com painel de administração.
@@ -39,7 +41,7 @@ A lista completa está no [site](https://wmelotech.com.br/#projetos).
 
 ## Quem está por trás
 
-**Wesley Eduardo** é engenheiro de software sênior, com mais de 15 anos de experiência. Trabalhou em sistemas de grande
+**Wesley Eduardo** é engenheiro de software sênior, com mais de 15 anos desenvolvendo software. Trabalhou em sistemas de grande
 porte, como a CVC Corp, as APIs do Saque-Aniversário do FGTS (Caixa, via Globalweb) e sistemas fiscais da Neogrid.
 É especialista em Java, Spring Boot e integrações bancárias. Também publicou uma pesquisa em IA e deu um minicurso de IA
 no IFMA. Mora em Santa Luzia, no Maranhão.
