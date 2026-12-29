@@ -60,13 +60,13 @@ Landing page institucional para apresentar a empresa, serviços e captar cliente
 ## Stack & Decisões Técnicas
 
 - **HTML/CSS/JS puro** — arquivo único `index.html`, sem framework, sem build step
-- **Fonts**: Outfit (display/headings) + JetBrains Mono (code/labels)
+- **Fonts**: Outfit (display/headings) + JetBrains Mono (code/labels), guardadas em `project-logos/fontes/` (essa pasta o build já copia). Um arquivo por fonte atende todos os pesos. Não voltar a carregar do Google Fonts: atrasava a abertura no celular
 - **Estilo visual**: Dark mode, tech moderno
 - **Cor accent**: `#00d4aa` (verde-tech)
 - **Background**: `#0a0a0f` (quase preto com tom azulado)
 - **Responsivo**: Mobile-first com breakpoints em 900px e 600px
 - **Animações**: Entrada suave ao rolar (IntersectionObserver) e hover; respeita "reduzir movimento" do aparelho
-- **Sem dependências externas** (exceto Google Fonts)
+- **Sem dependências externas**: a página não busca nada em outro servidor
 - **Logo**: SVG inline (vector, sem fundo, escala perfeita) + `logo.png` na raiz (README); a imagem de compartilhamento é `project-logos/og.png`
 - **Deploy**: Cloudflare Pages, projeto `wmelotech` (push na `main` publica sozinho em ~1 min). O build copia **só** `index.html`, `logo.png`, `project-logos/`, `robots.txt` e `sitemap.xml` para `publico/` (o `CLAUDE.md`, o `README.md` e o `plans/` não vão para o ar). **Arquivo público novo na raiz? Incluir no build command** (painel → Workers & Pages → wmelotech → Settings → Build).
 - **DNS**: Cloudflare (nameservers `corey.ns.cloudflare.com` + `jade.ns.cloudflare.com`)

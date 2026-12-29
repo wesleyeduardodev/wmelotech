@@ -17,8 +17,7 @@
 <meta name="twitter:image" content="https://wmelotech.com.br/project-logos/og.png">
 <meta name="theme-color" content="#0a0a0f">
 <link rel="canonical" href="https://wmelotech.com.br">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="project-logos/fontes/outfit.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -50,6 +49,10 @@
 }
 </script>
 <style>
+/* Fontes guardadas no próprio site (licença OFL): um arquivo só atende todos os pesos */
+@font-face { font-family: 'Outfit'; src: url('project-logos/fontes/outfit.woff2') format('woff2'); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('project-logos/fontes/jetbrains-mono.woff2') format('woff2'); font-weight: 400 600; font-display: swap; }
+
 :root {
   --bg-primary: #0a0a0f;
   --bg-secondary: #12121a;
